@@ -98,3 +98,7 @@ Kern und Oberfläche sind getrennt: `scanner`, `ports`, `esptool_runner` und
 ## Lizenz
 
 MIT
+
+---
+
+<sub>Entwickelt von **Paul-Rafael Hasan-Man** · [paul-rafael.com](https://paul-rafael.com)</sub>
